@@ -6,7 +6,7 @@
 <p align="center"><sub><b>English</b> · <a href="README.zh-CN.md">中文</a></sub></p>
 
 <p align="center">
-  👋 Hi! I'm <b>Siwen</b> — a student at <b>Shanghai Jiao Tong University</b>, School of International &amp; Public Affairs.<br>
+  👋 Hi! I'm <b>Siwen</b> — a master's student at <b>Shanghai Jiao Tong University</b>, School of International &amp; Public Affairs.<br>
   By day I study how governments adopt AI and what personality traits language models quietly internalize;<br>
   by night I turn those questions into tools people actually use.<br>
   I work the <b>AI-native way</b>: Claude Code is my lab bench and my build crew ✦
@@ -45,6 +45,33 @@
       <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="private">
       <br>
       <sub>The <b>WVS data base</b>: World Values Survey waves → replayable dialogue trajectories (to read model internals at the "asked, not yet answered" moment) + benchmark tables aligned with our lab's <b>WorldValuesBench</b> standard.</sub>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
+
+<img src="assets/header-experience.svg" width="330" alt="Experience · 经历">
+
+<table>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-byte.svg" width="56" alt="Chat bubbles with a magnifying glass doodle"></td>
+    <td>
+      <b>ByteDance</b> · Talent Strategy Operations Intern <sub>· 2026.08 – 2026.11</sub>
+      <br>
+      <sub>📊 Analyzed <b>35,000+</b> candidate feedback entries; distilled the 60% "unlock" share into <b>5 root-cause scenarios</b> with clear judgment rules — delivered an analysis report + process optimization proposals.<br>
+      ✨ Crystallized the taxonomy into a reusable <b>feedback-analysis Skill</b>, so the team could label new feedback without rebuilding the classification system from scratch.<br>
+      ☎️ Soloed <b>100+ candidate inquiries a day</b> during peak recruiting season, coordinating across departments; designed the unlock-handling <b>SOP</b> and piloted it through validation and iteration.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-pm.svg" width="56" alt="Browser window with a play button doodle"></td>
+    <td>
+      <b>Shanghai Longqing Info Tech</b> · Product Manager Intern <sub>· 2026.05 – 2026.07</sub>
+      <br>
+      <sub>🛒 Owned requirement research &amp; product design for e-commerce <b>livestream rooms</b>: C-end feature mapping, competitor analysis, user research → <b>PRD</b>.<br>
+      🎨 Built Figma prototypes plus interactive prototypes with Make AI / AI Studio, supporting dev &amp; design reviews.<br>
+      🤖 Brought Claude / Trae agents into the PRD-writing workflow and spread the practice across the team.</sub>
     </td>
   </tr>
 </table>

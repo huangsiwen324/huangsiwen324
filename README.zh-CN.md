@@ -6,7 +6,7 @@
 <p align="center"><sub><a href="README.md">English</a> · <b>中文</b></sub></p>
 
 <p align="center">
-  👋 嗨！我是<b>思文</b>——<b>上海交通大学</b>国际与公共事务学院的学生。<br>
+  👋 嗨！我是<b>思文</b>——<b>上海交通大学</b>国际与公共事务学院的硕士生。<br>
   白天研究政府如何采纳 AI、语言模型悄悄内化了哪些性格；<br>
   晚上把这些好奇做成真的能用的工具。<br>
   我按 <b>AI-native</b> 的方式工作：Claude Code 是我的实验台，也是我的施工队 ✦
@@ -45,6 +45,33 @@
       <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="私有">
       <br>
       <sub><b>WVS 数据基座</b>：把世界价值观调查各波数据变成可复放的对话轨迹（读模型「已问未答」时刻的内部状态）+ 对齐实验室 <b>WorldValuesBench</b> 标准的基准宽表。</sub>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
+
+<img src="assets/header-experience.svg" width="330" alt="实习经历">
+
+<table>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-byte.svg" width="56" alt="聊天气泡与放大镜涂鸦"></td>
+    <td>
+      <b>字节跳动</b> · 人才策略运营实习生 <sub>· 2026.08 – 2026.11</sub>
+      <br>
+      <sub>📊 全量分析 <b>35000+ 条</b>候选人反馈，把占比 60% 的「解锁类」提炼成 <b>5 大归因场景</b>与判定规则，输出分析报告 + 流程优化方案。<br>
+      ✨ 把场景分类标准沉淀成团队可复用的<b>「反馈分析 Skill」</b>，新反馈打标不用重复搭分类体系。<br>
+      ☎️ 校招高峰独立响应<b>日均 100+ 次咨询</b>、跨部门协调推进；基于归因设计解锁处理 <b>SOP</b>，试点落地并持续迭代。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-pm.svg" width="56" alt="带播放按钮的浏览器窗口涂鸦"></td>
+    <td>
+      <b>上海珑擎信息科技</b> · 产品经理实习生 <sub>· 2026.05 – 2026.07</sub>
+      <br>
+      <sub>🛒 负责电商<b>直播间</b>的需求调研与产品设计：C 端功能梳理、竞品分析、用户研究 → <b>PRD</b>。<br>
+      🎨 Figma 原型 + Make AI / AI Studio 可交互原型，支撑研发与设计评审。<br>
+      🤖 把 Claude、Trae 等 Agent 引入 PRD 撰写流程，并在团队内推广复用。</sub>
     </td>
   </tr>
 </table>
