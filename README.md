@@ -1,53 +1,24 @@
 <p align="center">
-  <img src="assets/banner.svg#gh-light-mode-only" alt="Siwen Huang 黄思文 — Digital Governance × LLM Interpretability, Researcher & AI Builder" width="100%">
-  <img src="assets/banner-dark.svg#gh-dark-mode-only" alt="Siwen Huang 黄思文 — Digital Governance × LLM Interpretability, Researcher & AI Builder" width="100%">
+  <img src="assets/banner.svg#gh-light-mode-only" alt="Siwen Huang 黄思文 — AI Product Manager · AI-native Builder" width="100%">
+  <img src="assets/banner-dark.svg#gh-dark-mode-only" alt="Siwen Huang 黄思文 — AI Product Manager · AI-native Builder" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/open-to-work-en.svg" alt="Open to Work — AI Product Manager, internships & campus roles" width="500">
 </p>
 
 <p align="center"><sub><b>English</b> · <a href="README.zh-CN.md">中文</a></sub></p>
 
 <p align="center">
-  👋 Hi! I'm <b>Siwen</b> — a master's student at <b>Shanghai Jiao Tong University</b>, School of International &amp; Public Affairs.<br>
-  By day I study how governments adopt AI and what personality traits language models quietly internalize;<br>
-  by night I turn those questions into tools people actually use.<br>
-  I work the <b>AI-native way</b>: Claude Code is my lab bench and my build crew ✦
+  👋 Hi! I'm <b>Siwen</b> — an <b>AI product manager</b>, open to internships &amp; campus roles.<br>
+  From user research to PRD, prototype to launch, I build AI products the <b>AI-native way</b> —<br>
+  Claude Code multi-agent workflows as my lab bench and my build crew ✦<br>
+  Master's at <b>SJTU</b> (School of International &amp; Public Affairs), studying how governments adopt AI — and what language models quietly internalize.
 </p>
 
 <p align="center">
   📧 <a href="mailto:huangsiwen@sjtu.edu.cn">huangsiwen@sjtu.edu.cn</a> · 🐙 <a href="https://github.com/huangsiwen324">@huangsiwen324</a>
 </p>
-
-<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
-
-<img src="assets/header-research.svg" width="300" alt="Research · 研究">
-
-<table>
-  <tr>
-    <td width="72" align="center"><img src="assets/ic-gov.svg" width="56" alt="Government building doodle"></td>
-    <td>
-      <b><a href="https://github.com/huangsiwen324/digital-gov-research">digital-gov-research</a></b>
-      <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="private">
-      <br>
-      <sub>Graduation thesis 🎓 — building an <b>event-level dataset of local government AI adoption</b> in China: which governments adopt, when, and what drives it.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/ic-persona.svg" width="56" alt="Smiling face with steering orbit doodle"></td>
-    <td>
-      <b><a href="https://github.com/The-Spinoza-Project/persona_vectors">persona_vectors</a></b>
-      <br>
-      <sub>Official repo of <b>Persona Vectors</b> — monitoring &amp; steering character traits in language models (NDIF · NNsight · vLLM on Qwen). I own the <b>family-of-origin (原生家庭)</b> trait domain: a 50-trait taxonomy plus an indirect-elicitation question bank — 40 questions per trait, none of which ever names the trait.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/ic-db.svg" width="56" alt="Happy bar chart doodle"></td>
-    <td>
-      <b><a href="https://github.com/huangsiwen324/data-base">data-base</a></b>
-      <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="private">
-      <br>
-      <sub>The <b>WVS data base</b>: World Values Survey waves → replayable dialogue trajectories (to read model internals at the "asked, not yet answered" moment) + benchmark tables aligned with our lab's <b>WorldValuesBench</b> standard.</sub>
-    </td>
-  </tr>
-</table>
 
 <img src="assets/divider.svg" width="100%" alt="—— section divider ——">
 
@@ -78,14 +49,6 @@
 
 <img src="assets/divider.svg" width="100%" alt="—— section divider ——">
 
-<img src="assets/header-now.svg" width="230" alt="Now · 现在">
-
-- 🎓 turning the government-AI-adoption dataset into my thesis
-- 🎭 family-of-origin trait domain: 50 traits, 2000 questions and counting
-- 🏆 SJTU 交我创 competition final on Dec 23 — shipping the pre-survey agent
-
-<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
-
 <img src="assets/header-projects.svg" width="300" alt="Projects · 项目">
 
 <table>
@@ -106,6 +69,47 @@
       <a href="http://47.117.57.116/"><img src="https://img.shields.io/badge/live%20demo-059669" height="16" alt="live demo"></a>
       <br>
       <sub>100 quota-sampled simulated respondents pre-test your questionnaire, so flaws — double-barreled questions, missing options, acquiescence bias — surface <b>before real humans ever see it</b>. Evidence-backed diagnosis + a rewrite → re-run → compare loop. Team lead, SJTU intelligent-agent competition.</sub>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
+
+<img src="assets/header-now.svg" width="230" alt="Now · 现在">
+
+- 🎓 turning the government-AI-adoption dataset into my thesis
+- 🎭 family-of-origin trait domain: 50 traits, 2000 questions and counting
+- 🏆 SJTU 交我创 competition final on Dec 23 — shipping the pre-survey agent
+
+<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
+
+<img src="assets/header-research.svg" width="300" alt="Research · 研究">
+
+<table>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-gov.svg" width="56" alt="Government building doodle"></td>
+    <td>
+      <b><a href="https://github.com/huangsiwen324/digital-gov-research">digital-gov-research</a></b>
+      <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="private">
+      <br>
+      <sub>Graduation thesis 🎓 — building an <b>event-level dataset of local government AI adoption</b> in China: which governments adopt, when, and what drives it.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-persona.svg" width="56" alt="Smiling face with steering orbit doodle"></td>
+    <td>
+      <b><a href="https://github.com/The-Spinoza-Project/persona_vectors">persona_vectors</a></b>
+      <br>
+      <sub>Official repo of <b>Persona Vectors</b> — monitoring &amp; steering character traits in language models (NDIF · NNsight · vLLM on Qwen). I own the <b>family-of-origin (原生家庭)</b> trait domain: a 50-trait taxonomy plus an indirect-elicitation question bank — 40 questions per trait, none of which ever names the trait.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-db.svg" width="56" alt="Happy bar chart doodle"></td>
+    <td>
+      <b><a href="https://github.com/huangsiwen324/data-base">data-base</a></b>
+      <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="private">
+      <br>
+      <sub>The <b>WVS data base</b>: World Values Survey waves → replayable dialogue trajectories (to read model internals at the "asked, not yet answered" moment) + benchmark tables aligned with our lab's <b>WorldValuesBench</b> standard.</sub>
     </td>
   </tr>
 </table>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
-  <title>Siwen Huang 黄思文 — digital governance &amp; LLM interpretability researcher, AI builder</title>
+  <title>Siwen Huang 黄思文 — AI product manager · AI-native builder</title>
   <defs>
     <pattern id="dots" width="48" height="48" patternUnits="userSpaceOnUse">
       <circle cx="24" cy="24" r="2.2" fill="#FFFFFF" opacity="0.06"/>
@@ -23,9 +23,9 @@
   <path d="M 86 200 Q 150 186 214 200 T 342 200 T 470 200" stroke="#F5B84A" stroke-width="7" fill="none" stroke-linecap="round"/>
 
   <path d="M 96 244 c -5 -7 -15 -4 -15 3 c 0 6 9 11 15 16 c 6 -5 15 -10 15 -16 c 0 -7 -10 -10 -15 -3 Z" fill="#FF90B3"/>
-  <text x="124" y="248" font-family="ui-rounded,'SF Pro Rounded','Hiragino Maru Gothic ProN','Yuanti SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="27" fill="#CFC8EA">Research · 数字政府 × LLM 可解释性</text>
+  <text x="124" y="248" font-family="ui-rounded,'SF Pro Rounded','Hiragino Maru Gothic ProN','Yuanti SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="27" fill="#CFC8EA">Product · 把 AI 做成真正好用的产品</text>
   <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(100 288) scale(0.55)" fill="#7CC7F5"/>
-  <text x="124" y="293" font-family="ui-rounded,'SF Pro Rounded','Hiragino Maru Gothic ProN','Yuanti SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="27" fill="#CFC8EA">Build · 帮人思考与反思的 AI 工具</text>
+  <text x="124" y="293" font-family="ui-rounded,'SF Pro Rounded','Hiragino Maru Gothic ProN','Yuanti SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="27" fill="#CFC8EA">AI-native · Claude Code × 多智能体工作流</text>
 
   <g transform="rotate(-2 240 341)">
     <rect x="88" y="324" width="310" height="46" rx="23" fill="#000000" opacity="0.3"/>

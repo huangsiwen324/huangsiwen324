@@ -1,53 +1,24 @@
 <p align="center">
-  <img src="assets/banner.svg#gh-light-mode-only" alt="黄思文 · Siwen Huang —— 数字政府 × LLM 可解释性 · 研究者 & AI 构建者" width="100%">
-  <img src="assets/banner-dark.svg#gh-dark-mode-only" alt="黄思文 · Siwen Huang —— 数字政府 × LLM 可解释性 · 研究者 & AI 构建者" width="100%">
+  <img src="assets/banner.svg#gh-light-mode-only" alt="黄思文 · Siwen Huang —— AI 产品经理 · AI-native 构建者" width="100%">
+  <img src="assets/banner-dark.svg#gh-dark-mode-only" alt="黄思文 · Siwen Huang —— AI 产品经理 · AI-native 构建者" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/open-to-work-zh.svg" alt="求职中——AI 产品经理 · 实习与校招" width="450">
 </p>
 
 <p align="center"><sub><a href="README.md">English</a> · <b>中文</b></sub></p>
 
 <p align="center">
-  👋 嗨！我是<b>思文</b>——<b>上海交通大学</b>国际与公共事务学院的硕士生。<br>
-  白天研究政府如何采纳 AI、语言模型悄悄内化了哪些性格；<br>
-  晚上把这些好奇做成真的能用的工具。<br>
-  我按 <b>AI-native</b> 的方式工作：Claude Code 是我的实验台，也是我的施工队 ✦
+  👋 嗨！我是<b>思文</b>——<b>AI 产品经理</b>，正在找实习 &amp; 校招机会。<br>
+  从用户调研、PRD 到原型、上线，我用 <b>AI-native</b> 的方式一路把产品做出来——<br>
+  Claude Code 多智能体工作流既是我的实验台也是我的施工队 ✦<br>
+  上海交大国际与公共事务学院硕士在读，研究政府如何采纳 AI——以及语言模型悄悄内化了什么。
 </p>
 
 <p align="center">
   📧 <a href="mailto:huangsiwen@sjtu.edu.cn">huangsiwen@sjtu.edu.cn</a> · 🐙 <a href="https://github.com/huangsiwen324">@huangsiwen324</a>
 </p>
-
-<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
-
-<img src="assets/header-research.svg" width="300" alt="研究">
-
-<table>
-  <tr>
-    <td width="72" align="center"><img src="assets/ic-gov.svg" width="56" alt="政府建筑涂鸦"></td>
-    <td>
-      <b><a href="https://github.com/huangsiwen324/digital-gov-research">digital-gov-research</a></b>
-      <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="私有">
-      <br>
-      <sub>毕业论文 🎓——构建<b>中国地方政府 AI 采纳的事件级数据集</b>：谁采纳了、什么时候、为什么？</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/ic-persona.svg" width="56" alt="被轨道环绕的笑脸涂鸦"></td>
-    <td>
-      <b><a href="https://github.com/The-Spinoza-Project/persona_vectors">persona_vectors</a></b>
-      <br>
-      <sub><b>Persona Vectors</b> 官方仓库：监测与控制语言模型性格特质的方法（NDIF · NNsight · vLLM 上的 Qwen）。我负责<b>「原生家庭」特质领域</b>：50 特质清单 + 间接诱导题库（每特质 40 题，全程不出现特质名）。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/ic-db.svg" width="56" alt="快乐柱状图涂鸦"></td>
-    <td>
-      <b><a href="https://github.com/huangsiwen324/data-base">data-base</a></b>
-      <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="私有">
-      <br>
-      <sub><b>WVS 数据基座</b>：把世界价值观调查各波数据变成可复放的对话轨迹（读模型「已问未答」时刻的内部状态）+ 对齐实验室 <b>WorldValuesBench</b> 标准的基准宽表。</sub>
-    </td>
-  </tr>
-</table>
 
 <img src="assets/divider.svg" width="100%" alt="—— section divider ——">
 
@@ -78,14 +49,6 @@
 
 <img src="assets/divider.svg" width="100%" alt="—— section divider ——">
 
-<img src="assets/header-now.svg" width="230" alt="现在">
-
-- 🎓 把政府 AI 采纳数据集炖成毕业论文
-- 🎭 「原生家庭」特质领域：50 个特质，2000 道题起跳
-- 🏆 交我创决赛 12·23 —— 问卷预调查智能体上线冲刺
-
-<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
-
 <img src="assets/header-projects.svg" width="300" alt="项目">
 
 <table>
@@ -106,6 +69,47 @@
       <a href="http://47.117.57.116/"><img src="https://img.shields.io/badge/%E7%BA%BF%E4%B8%8Ademo-059669" height="16" alt="线上 demo"></a>
       <br>
       <sub>100 个按人口学配额生成的模拟受访者先替你试填问卷，让缺陷——双管问题、选项不全、同意倾向——<b>赶在真人看到之前</b>暴露出来。带证据的诊断报告 + 「一键改写缺陷题 → 面板重答 → 指标对比」闭环。上海交大智能体创新大赛作品，队长。</sub>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
+
+<img src="assets/header-now.svg" width="230" alt="现在">
+
+- 🎓 把政府 AI 采纳数据集炖成毕业论文
+- 🎭 「原生家庭」特质领域：50 个特质，2000 道题起跳
+- 🏆 交我创决赛 12·23 —— 问卷预调查智能体上线冲刺
+
+<img src="assets/divider.svg" width="100%" alt="—— section divider ——">
+
+<img src="assets/header-research.svg" width="300" alt="研究">
+
+<table>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-gov.svg" width="56" alt="政府建筑涂鸦"></td>
+    <td>
+      <b><a href="https://github.com/huangsiwen324/digital-gov-research">digital-gov-research</a></b>
+      <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="私有">
+      <br>
+      <sub>毕业论文 🎓——构建<b>中国地方政府 AI 采纳的事件级数据集</b>：谁采纳了、什么时候、为什么？</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-persona.svg" width="56" alt="被轨道环绕的笑脸涂鸦"></td>
+    <td>
+      <b><a href="https://github.com/The-Spinoza-Project/persona_vectors">persona_vectors</a></b>
+      <br>
+      <sub><b>Persona Vectors</b> 官方仓库：监测与控制语言模型性格特质的方法（NDIF · NNsight · vLLM 上的 Qwen）。我负责<b>「原生家庭」特质领域</b>：50 特质清单 + 间接诱导题库（每特质 40 题，全程不出现特质名）。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><img src="assets/ic-db.svg" width="56" alt="快乐柱状图涂鸦"></td>
+    <td>
+      <b><a href="https://github.com/huangsiwen324/data-base">data-base</a></b>
+      <img src="https://img.shields.io/badge/private-9CA3AF" height="16" alt="私有">
+      <br>
+      <sub><b>WVS 数据基座</b>：把世界价值观调查各波数据变成可复放的对话轨迹（读模型「已问未答」时刻的内部状态）+ 对齐实验室 <b>WorldValuesBench</b> 标准的基准宽表。</sub>
     </td>
   </tr>
 </table>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="64" viewBox="0 0 500 64">
+  <title>Open to work — AI Product Manager, intern and campus roles</title>
+  <g transform="rotate(-1.5 250 32)">
+    <rect x="10" y="14" width="480" height="44" rx="22" fill="#4A3B5C" opacity="0.14"/>
+    <rect x="10" y="8" width="480" height="44" rx="22" fill="#FFD166" stroke="#FFFFFF" stroke-width="5"/>
+    <path d="M 44 22 h 15 a 4 4 0 0 1 4 4 v 2 h -23 v -2 a 4 4 0 0 1 4 -4 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3.5" stroke-linejoin="round"/>
+    <rect x="36" y="27" width="35" height="21" rx="5" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3.5"/>
+    <path d="M 36 36 h 35" stroke="#4A3B5C" stroke-width="3"/>
+    <circle cx="53.5" cy="44" r="2.4" fill="#FF6F9C"/>
+    <text x="272" y="37" font-family="ui-rounded,'SF Pro Rounded','Hiragino Maru Gothic ProN','Yuanti SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="800" fill="#4A3B5C" text-anchor="middle">Open to Work · AI Product Manager</text>
+    <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(462 22) scale(0.42)" fill="#FF6F9C"/>
+  </g>
+</svg>
