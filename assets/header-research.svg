@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 44">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#3B5BDB"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="44" rx="22" fill="url(#g)"/>
+  <circle cx="28" cy="22" r="6.5" fill="#FBBF24"/>
+  <text x="120" y="28.5" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Research · 研究</text>
+</svg>
