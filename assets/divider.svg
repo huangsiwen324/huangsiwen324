@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24">
-  <g stroke="#94A3B8" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round">
-    <path d="M60 12 H565"/>
-    <path d="M635 12 H1140"/>
-  </g>
-  <path d="M600 5 L607 12 L600 19 L593 12 Z" fill="#F59E0B" opacity="0.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40">
+  <title>Divider</title>
+  <path d="M 60 22 Q 110 8 160 22 T 260 22 T 360 22 T 460 22 T 560 22" stroke="#F5B84A" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 1140 22 Q 1090 8 1040 22 T 940 22 T 840 22 T 740 22 T 640 22" stroke="#F5B84A" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(600 22) scale(1.15)" fill="#FF90B3"/>
 </svg>

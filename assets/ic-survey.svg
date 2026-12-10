@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2563EB"/>
-      <stop offset="1" stop-color="#60A5FA"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#g)"/>
-  <rect x="16" y="10" width="16" height="28" rx="3.5" fill="#FFFFFF"/>
-  <rect x="20.8" y="6.5" width="6.4" height="5" rx="2" fill="#FFFFFF"/>
-  <path d="M20.2 24.5 L23.6 28.1 L29.8 20.6" stroke="#2563EB" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>AI pre-survey agent</title>
+  <rect x="20" y="18" width="56" height="70" rx="10" fill="#A8D8F5" stroke="#FFFFFF" stroke-width="10"/>
+  <rect x="20" y="18" width="56" height="70" rx="10" fill="#A8D8F5" stroke="#4A3B5C" stroke-width="5"/>
+  <rect x="27" y="30" width="42" height="52" rx="5" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="4"/>
+  <rect x="37" y="12" width="22" height="12" rx="6" fill="#FFD166" stroke="#FFFFFF" stroke-width="9"/>
+  <rect x="37" y="12" width="22" height="12" rx="6" fill="#FFD166" stroke="#4A3B5C" stroke-width="4"/>
+  <path d="M 34 40 H 62" stroke="#4A3B5C" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 34 48 H 58" stroke="#4A3B5C" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 34 56 H 55" stroke="#4A3B5C" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 36 62 L 45 71 L 64 47" stroke="#FF6F9C" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(78 14) scale(0.5)" fill="#F5B84A"/>
 </svg>

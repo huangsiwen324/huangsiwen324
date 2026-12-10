@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <title>Stack sticker sheet — Python, TypeScript, Next.js, NNsight, vLLM, Claude Code, R, MCP</title>
+  <g font-family="ui-rounded,'SF Pro Rounded','Hiragino Maru Gothic ProN','Yuanti SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="800" fill="#4A3B5C" text-anchor="middle">
+    <g transform="rotate(-3 195 53)">
+      <rect x="100" y="31" width="190" height="54" rx="27" fill="#4A3B5C" opacity="0.12"/>
+      <rect x="100" y="26" width="190" height="54" rx="27" fill="#FFB3C9" stroke="#FFFFFF" stroke-width="5"/>
+      <text x="195" y="62">Python</text>
+    </g>
+    <g transform="rotate(2 405 53)">
+      <rect x="310" y="31" width="190" height="54" rx="27" fill="#4A3B5C" opacity="0.12"/>
+      <rect x="310" y="26" width="190" height="54" rx="27" fill="#A8D8F5" stroke="#FFFFFF" stroke-width="5"/>
+      <text x="405" y="62">TypeScript</text>
+    </g>
+    <g transform="rotate(-2 615 53)">
+      <rect x="520" y="31" width="190" height="54" rx="27" fill="#4A3B5C" opacity="0.12"/>
+      <rect x="520" y="26" width="190" height="54" rx="27" fill="#A9EDD8" stroke="#FFFFFF" stroke-width="5"/>
+      <text x="615" y="62">Next.js</text>
+    </g>
+    <g transform="rotate(3 825 53)">
+      <rect x="730" y="31" width="190" height="54" rx="27" fill="#4A3B5C" opacity="0.12"/>
+      <rect x="730" y="26" width="190" height="54" rx="27" fill="#C9B6F5" stroke="#FFFFFF" stroke-width="5"/>
+      <text x="825" y="62">NNsight</text>
+    </g>
+    <g transform="rotate(2 215 167)">
+      <rect x="120" y="145" width="190" height="54" rx="27" fill="#4A3B5C" opacity="0.12"/>
+      <rect x="120" y="140" width="190" height="54" rx="27" fill="#FFB3C9" stroke="#FFFFFF" stroke-width="5"/>
+      <text x="215" y="176">vLLM</text>
+    </g>
+    <g transform="rotate(-3 435 167)">
+      <rect x="330" y="145" width="210" height="54" rx="27" fill="#4A3B5C" opacity="0.12"/>
+      <rect x="330" y="140" width="210" height="54" rx="27" fill="#A8D8F5" stroke="#FFFFFF" stroke-width="5"/>
+      <text x="435" y="176">Claude Code</text>
+    </g>
+    <g transform="rotate(-2 625 167)">
+      <rect x="560" y="145" width="130" height="54" rx="27" fill="#4A3B5C" opacity="0.12"/>
+      <rect x="560" y="140" width="130" height="54" rx="27" fill="#A9EDD8" stroke="#FFFFFF" stroke-width="5"/>
+      <text x="625" y="176">R</text>
+    </g>
+    <g transform="rotate(3 795 167)">
+      <rect x="710" y="145" width="170" height="54" rx="27" fill="#4A3B5C" opacity="0.12"/>
+      <rect x="710" y="140" width="170" height="54" rx="27" fill="#FFE08A" stroke="#FFFFFF" stroke-width="5"/>
+      <text x="795" y="176">MCP</text>
+    </g>
+  </g>
+  <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(1000 45) scale(0.8)" fill="#F5B84A"/>
+  <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(1075 85) scale(0.5)" fill="#FF90B3"/>
+  <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(1005 175) scale(0.7)" fill="#7CC7F5"/>
+  <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(55 195) scale(0.55)" fill="#FF90B3"/>
+  <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(950 120) scale(0.6)" fill="#F5B84A"/>
+  <path d="M 0 -11 Q 2.2 -2.2 11 0 Q 2.2 2.2 0 11 Q -2.2 2.2 -11 0 Q -2.2 -2.2 0 -11 Z" transform="translate(1150 130) scale(0.5)" fill="#72E6CD"/>
+</svg>
